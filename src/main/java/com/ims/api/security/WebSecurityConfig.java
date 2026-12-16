@@ -83,7 +83,7 @@ public class WebSecurityConfig {
     }
 
     // 1. Add this field inside WebSecurityConfig class:
-    @Value("${ALLOWED_ORIGINS:https://vercel.app}")
+    @Value("${ALLOWED_ORIGINS:https://imsbyyash.vercel.app,http://localhost:3000}")
     private String allowedOrigins;
 
     // 2. Replace your existing corsConfigurationSource() method in WebSecurityConfig with this:
